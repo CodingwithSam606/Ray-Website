@@ -1,0 +1,617 @@
+/* =========================================
+   RAY BEAUTY — BOOKING PAGE
+   DARK • GOLD • CREAM
+========================================= */
+
+.rb-booking-page {
+  width: 100%;
+  overflow: hidden;
+  background: #10100f;
+  color: #f3eee5;
+}
+
+.rb-booking-page * {
+  box-sizing: border-box;
+}
+
+.rb-booking-page a {
+  text-decoration: none;
+}
+
+.rb-booking-page button,
+.rb-booking-page input,
+.rb-booking-page select,
+.rb-booking-page textarea {
+  font: inherit;
+}
+
+/* =========================================
+   SHARED ELEMENTS
+========================================= */
+
+.rb-booking-eyebrow,
+.rb-booking-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #b99a63;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  line-height: 1.6;
+}
+
+.rb-booking-eyebrow::before,
+.rb-booking-section-label::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: #b99a63;
+}
+
+.rb-booking-page h1,
+.rb-booking-page h2,
+.rb-booking-page h3,
+.rb-booking-page p {
+  margin-top: 0;
+}
+
+.rb-booking-page h1,
+.rb-booking-page h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+}
+
+.rb-booking-page h1 em,
+.rb-booking-page h2 em {
+  color: #b99a63;
+  font-weight: 400;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.rb-booking-hero {
+  position: relative;
+  min-height: 680px;
+  padding: 150px 8% 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(
+      ellipse at 50% 40%,
+      rgba(185, 154, 99, 0.11),
+      transparent 48%
+    ),
+    #10100f;
+}
+
+.rb-booking-hero-content {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.rb-booking-hero-content .rb-booking-eyebrow {
+  justify-content: center;
+}
+
+.rb-booking-hero h1 {
+  margin: 30px 0 25px;
+  font-size: clamp(58px, 8vw, 108px);
+  line-height: 1.02;
+  letter-spacing: -3px;
+}
+
+.rb-booking-hero-content > p {
+  max-width: 510px;
+  margin: 0 auto;
+  color: rgba(243, 238, 229, 0.65);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.rb-booking-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 42px;
+  color: #b99a63;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: gap 0.3s ease;
+}
+
+.rb-booking-scroll:hover {
+  gap: 27px;
+}
+
+.rb-booking-scroll span {
+  font-size: 19px;
+  font-weight: 300;
+}
+
+.rb-booking-hero-bottom {
+  position: absolute;
+  bottom: 28px;
+  left: 8%;
+  right: 8%;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(243, 238, 229, 0.4);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+
+/* =========================================
+   BOOKING INTRO
+========================================= */
+
+.rb-booking-intro {
+  padding: 105px 8% 100px;
+  background: #e8ddc5;
+  color: #171613;
+  text-align: center;
+}
+
+.rb-booking-intro .rb-booking-section-label {
+  color: #947747;
+}
+
+.rb-booking-intro .rb-booking-section-label::before {
+  background: #947747;
+}
+
+.rb-booking-intro h2 {
+  max-width: 850px;
+  margin: 27px auto 22px;
+  font-size: clamp(36px, 5vw, 62px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+}
+
+.rb-booking-intro h2 em {
+  color: #947747;
+}
+
+.rb-booking-intro > p {
+  max-width: 570px;
+  margin: 0 auto;
+  color: rgba(23, 22, 19, 0.65);
+  font-size: 13px;
+  line-height: 2;
+}
+
+
+/* =========================================
+   BOOKING FORM SECTION
+========================================= */
+
+.rb-booking-section {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 100px;
+  align-items: start;
+  padding: 125px 9%;
+  background: #10100f;
+}
+
+.rb-booking-form-heading {
+  position: sticky;
+  top: 120px;
+}
+
+.rb-booking-form-heading h2 {
+  margin: 27px 0 22px;
+  font-size: clamp(45px, 5vw, 67px);
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+}
+
+.rb-booking-form-heading > p {
+  max-width: 330px;
+  color: rgba(243, 238, 229, 0.55);
+  font-size: 13px;
+  line-height: 2;
+}
+
+
+/* =========================================
+   FORM CONTAINER
+========================================= */
+
+.rb-booking-form {
+  width: 100%;
+  padding: 45px;
+  border: 1px solid rgba(185, 154, 99, 0.25);
+  background: #171613;
+}
+
+.rb-booking-form-section {
+  padding-bottom: 40px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid rgba(243, 238, 229, 0.12);
+}
+
+.rb-booking-form-section:last-of-type {
+  margin-bottom: 30px;
+}
+
+.rb-booking-form-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 30px;
+}
+
+.rb-booking-form-section-heading > span {
+  color: #b99a63;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+}
+
+.rb-booking-form-section-heading h3 {
+  margin: 0;
+  color: #f3eee5;
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.rb-booking-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px 22px;
+}
+
+.rb-booking-field {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.rb-booking-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.rb-booking-field label {
+  color: rgba(243, 238, 229, 0.65);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.rb-booking-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.rb-booking-input-wrap svg {
+  position: absolute;
+  left: 16px;
+  width: 16px;
+  height: 16px;
+  color: #b99a63;
+  pointer-events: none;
+}
+
+.rb-booking-field input,
+.rb-booking-field select,
+.rb-booking-field textarea {
+  width: 100%;
+  min-width: 0;
+  outline: none;
+  border: 1px solid rgba(243, 238, 229, 0.16);
+  border-radius: 0;
+  background: #10100f;
+  color: #f3eee5;
+  font-size: 12px;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+.rb-booking-field input {
+  height: 55px;
+  padding: 0 15px 0 45px;
+}
+
+.rb-booking-field select {
+  height: 55px;
+  padding: 0 15px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.rb-booking-field textarea {
+  min-height: 145px;
+  padding: 17px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.rb-booking-field input::placeholder,
+.rb-booking-field textarea::placeholder {
+  color: rgba(243, 238, 229, 0.32);
+  font-size: 11px;
+}
+
+.rb-booking-field input:focus,
+.rb-booking-field select:focus,
+.rb-booking-field textarea:focus {
+  border-color: #b99a63;
+  background: #13120f;
+}
+
+.rb-booking-field select:invalid {
+  color: rgba(243, 238, 229, 0.4);
+}
+
+.rb-booking-field select option {
+  background: #171613;
+  color: #f3eee5;
+}
+
+.rb-booking-field input[type="date"],
+.rb-booking-field input[type="time"] {
+  color-scheme: dark;
+}
+
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.rb-booking-submit {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.rb-booking-submit > p {
+  max-width: 430px;
+  margin: 0;
+  color: rgba(243, 238, 229, 0.45);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.rb-booking-submit-button {
+  width: fit-content;
+  min-height: 56px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 0 25px;
+  border: 1px solid #b99a63;
+  background: #b99a63;
+  color: #10100f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.rb-booking-submit-button:hover {
+  background: transparent;
+  color: #b99a63;
+}
+
+.rb-booking-submit-button svg {
+  transition: transform 0.3s ease;
+}
+
+.rb-booking-submit-button:hover svg {
+  transform: translate(4px, -4px);
+}
+
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.rb-booking-cta {
+  padding: 115px 8%;
+  text-align: center;
+  background:
+    radial-gradient(
+      ellipse at 50% 50%,
+      rgba(185, 154, 99, 0.12),
+      transparent 55%
+    ),
+    #171613;
+}
+
+.rb-booking-cta .rb-booking-section-label {
+  justify-content: center;
+}
+
+.rb-booking-cta h2 {
+  margin: 27px 0 20px;
+  font-size: clamp(48px, 6vw, 75px);
+  line-height: 1.08;
+}
+
+.rb-booking-cta > p {
+  max-width: 430px;
+  margin: 0 auto;
+  color: rgba(243, 238, 229, 0.6);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.rb-booking-cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 35px;
+  padding: 17px 25px;
+  border: 1px solid #b99a63;
+  color: #b99a63;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.rb-booking-cta-button:hover {
+  background: #b99a63;
+  color: #10100f;
+}
+
+.rb-booking-cta-button svg {
+  transition: transform 0.3s ease;
+}
+
+.rb-booking-cta-button:hover svg {
+  transform: translate(4px, -4px);
+}
+
+
+/* =========================================
+   RESPONSIVE — TABLETS
+========================================= */
+
+@media (max-width: 1050px) {
+  .rb-booking-section {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding: 100px 7%;
+  }
+
+  .rb-booking-form-heading {
+    position: static;
+  }
+
+  .rb-booking-form-heading > p {
+    max-width: 500px;
+  }
+}
+
+
+/* =========================================
+   RESPONSIVE — MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+  .rb-booking-hero {
+    min-height: 610px;
+    padding: 130px 7% 100px;
+  }
+
+  .rb-booking-hero h1 {
+    font-size: clamp(52px, 12vw, 75px);
+    letter-spacing: -2px;
+  }
+
+  .rb-booking-hero-content > p {
+    font-size: 12px;
+  }
+
+  .rb-booking-hero-bottom {
+    left: 7%;
+    right: 7%;
+    font-size: 8px;
+  }
+
+  .rb-booking-intro {
+    padding: 80px 7%;
+  }
+
+  .rb-booking-intro h2 {
+    font-size: 40px;
+  }
+
+  .rb-booking-section {
+    padding: 85px 6%;
+    gap: 40px;
+  }
+
+  .rb-booking-form-heading h2 {
+    font-size: 53px;
+  }
+
+  .rb-booking-form {
+    padding: 30px 22px;
+  }
+
+  .rb-booking-fields {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .rb-booking-field.full-width {
+    grid-column: auto;
+  }
+
+  .rb-booking-form-section-heading h3 {
+    font-size: 21px;
+  }
+
+  .rb-booking-cta {
+    padding: 90px 7%;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+  .rb-booking-hero {
+    min-height: 560px;
+  }
+
+  .rb-booking-hero h1 {
+    font-size: 49px;
+  }
+
+  .rb-booking-eyebrow,
+  .rb-booking-section-label {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .rb-booking-hero-bottom {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .rb-booking-intro h2 {
+    font-size: 34px;
+  }
+
+  .rb-booking-form {
+    padding: 27px 17px;
+  }
+
+  .rb-booking-form-heading h2 {
+    font-size: 46px;
+  }
+
+  .rb-booking-submit-button {
+    width: 100%;
+    gap: 15px;
+    padding: 0 12px;
+    font-size: 9px;
+  }
+
+  .rb-booking-cta h2 {
+    font-size: 48px;
+  }
+}

@@ -1,0 +1,1121 @@
+/* =========================================
+   RAY BEAUTY — PORTFOLIO
+   DARK EDITORIAL / ARTISTIC LUXURY
+========================================= */
+
+.rb-portfolio-page {
+  width: 100%;
+  background: #10100f;
+  color: #f3eee5;
+  overflow: hidden;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.rb-portfolio-hero {
+  min-height: 680px;
+  padding: 100px 9%;
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 70px;
+  position: relative;
+  background:
+    radial-gradient(
+      circle at 10% 80%,
+      rgba(150, 116, 61, 0.12),
+      transparent 35%
+    ),
+    #10100f;
+}
+
+.rb-portfolio-hero-content {
+  grid-column: 1;
+  grid-row: 1;
+  max-width: 700px;
+  position: relative;
+  z-index: 2;
+}
+
+.rb-portfolio-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #b99a63;
+  font-size: 10px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 35px;
+}
+
+.rb-portfolio-eyebrow::before {
+  content: "";
+  width: 35px;
+  height: 1px;
+  background: #b99a63;
+}
+
+.rb-portfolio-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(58px, 7vw, 105px);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -4px;
+  margin: 0;
+}
+
+.rb-portfolio-hero h1 em {
+  color: #b99a63;
+  font-weight: 400;
+}
+
+.rb-portfolio-hero-description {
+  max-width: 390px;
+  color: #a49d91;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 30px;
+}
+
+.rb-portfolio-hero-image {
+  grid-column: 2;
+  grid-row: 1;
+  height: 510px;
+  width: 100%;
+  position: relative;
+  border: 1px solid rgba(185, 154, 99, 0.5);
+  padding: 10px;
+}
+
+.rb-portfolio-hero-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: saturate(0.85);
+}
+
+.rb-portfolio-hero-bottom {
+  position: absolute;
+  bottom: 35px;
+  left: 9%;
+  right: 9%;
+  display: flex;
+  justify-content: space-between;
+  color: #817b70;
+  font-size: 9px;
+  letter-spacing: 3px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  padding-top: 18px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.rb-portfolio-intro {
+  padding: 110px 9%;
+  background: #E8DDC5;
+  color: #171613;
+}
+
+.rb-portfolio-intro-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 65px;
+}
+
+.rb-portfolio-intro-top span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #8d7751;
+}
+
+.rb-portfolio-intro-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: end;
+}
+
+.rb-portfolio-intro h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: 1.12;
+  font-weight: 400;
+  margin: 0;
+}
+
+.rb-portfolio-intro h2 em {
+  color: #96743d;
+}
+
+.rb-portfolio-intro p {
+  max-width: 440px;
+  color: #686054;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* =========================================
+   GALLERY
+========================================= */
+
+.rb-portfolio-gallery {
+  padding: 110px 9% 140px;
+  background: #10100f;
+}
+
+.rb-portfolio-gallery-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 65px;
+}
+
+.rb-portfolio-gallery-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 5vw, 75px);
+  font-weight: 400;
+  margin: 15px 0 0;
+}
+
+.rb-portfolio-gallery-heading p {
+  color: #8d877d;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.rb-portfolio-gallery-count {
+  color: #8d877d;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.rb-portfolio-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 55px;
+}
+
+.rb-portfolio-filters button {
+  border: 1px solid rgba(255,255,255,0.18);
+  background: transparent;
+  color: #a49d91;
+  padding: 12px 20px;
+  font-family: inherit;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.rb-portfolio-filters button:hover,
+.rb-portfolio-filters button.active {
+  background: #b99a63;
+  border-color: #b99a63;
+  color: #10100f;
+}
+
+.rb-portfolio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px 35px;
+  align-items: start;
+}
+
+.rb-portfolio-card:nth-child(even) {
+  margin-top: 100px;
+}
+
+.rb-portfolio-card {
+  position: relative;
+  min-width: 0;
+}
+
+.rb-portfolio-card-image {
+  position: relative;
+  height: 540px;
+  overflow: hidden;
+  background: #1c1b18;
+}
+
+.rb-portfolio-card:nth-child(3n) .rb-portfolio-card-image {
+  height: 440px;
+}
+
+.rb-portfolio-card:nth-child(4n) .rb-portfolio-card-image {
+  height: 590px;
+}
+
+.rb-portfolio-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.8s ease;
+  filter: saturate(0.85);
+}
+
+.rb-portfolio-card:hover .rb-portfolio-card-image img {
+  transform: scale(1.045);
+  filter: saturate(1);
+}
+
+.rb-portfolio-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(16,16,15,0.12);
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 25px;
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.rb-portfolio-card:hover .rb-portfolio-card-overlay {
+  opacity: 1;
+}
+
+.rb-portfolio-card-overlay svg {
+  width: 48px;
+  height: 48px;
+  padding: 14px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+}
+
+.rb-portfolio-card-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 23px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.16);
+}
+
+.rb-portfolio-card-details h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.rb-portfolio-card-details span {
+  color: #a38a5b;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.rb-portfolio-card-number {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  z-index: 2;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.rb-portfolio-card-index {
+  color: #817b70;
+}
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.rb-portfolio-section-label {
+  color: #b99a63;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+/* =========================================
+   CLOSING CTA
+========================================= */
+
+.rb-portfolio-cta {
+  padding: 130px 9%;
+  text-align: center;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(150, 116, 61, 0.14),
+      transparent 55%
+    ),
+    #171613;
+}
+
+.rb-portfolio-cta > span {
+  color: #b99a63;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.rb-portfolio-cta h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(45px, 6vw, 82px);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 25px 0 35px;
+}
+
+.rb-portfolio-cta h2 em {
+  color: #b99a63;
+}
+
+.rb-portfolio-cta > p {
+  color: #a49d91;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.rb-portfolio-cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 17px 30px;
+  border: 1px solid #b99a63;
+  color: #b99a63;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+.rb-portfolio-cta-button:hover {
+  background: #b99a63;
+  color: #10100f;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .rb-portfolio-hero {
+    padding-inline: 6%;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 30px;
+  }
+
+  .rb-portfolio-hero h1 {
+    font-size: 65px;
+  }
+
+  .rb-portfolio-hero-image {
+    height: 420px;
+  }
+
+  .rb-portfolio-intro-content {
+    gap: 45px;
+  }
+
+  .rb-portfolio-gallery {
+    padding-inline: 6%;
+  }
+
+  .rb-portfolio-card-image {
+    height: 430px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .rb-portfolio-hero {
+    min-height: 600px;
+    padding: 125px 5% 75px;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 14px;
+  }
+
+  .rb-portfolio-hero h1 {
+    font-size: clamp(27px, 7vw, 39px);
+    letter-spacing: -1.5px;
+  }
+
+  .rb-portfolio-eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+    gap: 7px;
+  }
+
+  .rb-portfolio-eyebrow::before {
+    width: 15px;
+  }
+
+  .rb-portfolio-hero-description {
+    font-size: 10px;
+    line-height: 1.7;
+    margin-top: 18px;
+  }
+
+  .rb-portfolio-hero-image {
+    height: 320px;
+    padding: 5px;
+  }
+
+  .rb-portfolio-hero-bottom {
+    left: 5%;
+    right: 5%;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .rb-portfolio-intro {
+    padding: 75px 7%;
+  }
+
+  .rb-portfolio-intro-top {
+    margin-bottom: 40px;
+  }
+
+  .rb-portfolio-intro-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .rb-portfolio-intro h2 {
+    font-size: 46px;
+  }
+
+  .rb-portfolio-gallery {
+    padding: 80px 5% 100px;
+  }
+
+  .rb-portfolio-gallery-heading {
+    display: block;
+    margin-bottom: 40px;
+  }
+
+  .rb-portfolio-gallery-heading h2 {
+    font-size: 48px;
+  }
+
+  .rb-portfolio-gallery-count {
+    display: inline-block;
+    margin-top: 15px;
+  }
+
+  .rb-portfolio-filters {
+    gap: 8px;
+    margin-bottom: 35px;
+  }
+
+  .rb-portfolio-filters button {
+    padding: 10px 12px;
+    font-size: 8px;
+  }
+
+  .rb-portfolio-grid {
+    gap: 45px 12px;
+  }
+
+  .rb-portfolio-card:nth-child(even) {
+    margin-top: 55px;
+  }
+
+  .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(3n) .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(4n) .rb-portfolio-card-image {
+    height: 260px;
+  }
+
+  .rb-portfolio-card-details {
+    display: block;
+    padding: 15px 0;
+  }
+
+  .rb-portfolio-card-details h3 {
+    font-size: 17px;
+  }
+
+  .rb-portfolio-card-details span {
+    display: block;
+    margin-top: 8px;
+    font-size: 7px;
+  }
+
+  .rb-portfolio-cta {
+    padding: 95px 7%;
+  }
+
+  .rb-portfolio-cta h2 {
+    font-size: 48px;
+  }
+
+}
+
+/* =========================================
+   RAY BEAUTY — PORTFOLIO RESPONSIVE REFINEMENT
+   LAPTOP • TABLET • MOBILE
+========================================= */
+
+
+/* =========================================
+   LARGE TABLETS & SMALL LAPTOPS
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .rb-portfolio-hero {
+    min-height: 620px;
+    padding-inline: 7%;
+    gap: 45px;
+  }
+
+  .rb-portfolio-hero h1 {
+    font-size: clamp(55px, 6.5vw, 78px);
+  }
+
+  .rb-portfolio-hero-image {
+    height: 460px;
+  }
+
+  .rb-portfolio-intro-content {
+    gap: 65px;
+  }
+
+  .rb-portfolio-gallery {
+    padding-inline: 7%;
+  }
+
+  .rb-portfolio-card-image {
+    height: 490px;
+  }
+
+}
+
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+  /* HERO */
+
+  .rb-portfolio-hero {
+    min-height: 600px;
+    padding: 120px 6% 90px;
+    gap: 30px;
+  }
+
+  .rb-portfolio-hero h1 {
+    font-size: clamp(48px, 6.5vw, 65px);
+    letter-spacing: -3px;
+  }
+
+  .rb-portfolio-hero-description {
+    font-size: 13px;
+  }
+
+  .rb-portfolio-hero-image {
+    height: 400px;
+  }
+
+  /* INTRO */
+
+  .rb-portfolio-intro {
+    padding: 100px 6%;
+  }
+
+  .rb-portfolio-intro-content {
+    gap: 40px;
+  }
+
+  .rb-portfolio-intro h2 {
+    font-size: clamp(42px, 5.5vw, 58px);
+  }
+
+  .rb-portfolio-intro p {
+    font-size: 13px;
+  }
+
+  /* GALLERY */
+
+  .rb-portfolio-gallery {
+    padding: 100px 6% 120px;
+  }
+
+  .rb-portfolio-gallery-heading {
+    gap: 30px;
+  }
+
+  .rb-portfolio-grid {
+    gap: 65px 25px;
+  }
+
+  .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(3n) .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(4n) .rb-portfolio-card-image {
+    height: 400px;
+  }
+
+  .rb-portfolio-card:nth-child(even) {
+    margin-top: 75px;
+  }
+
+  /* CTA */
+
+  .rb-portfolio-cta {
+    padding: 110px 7%;
+  }
+
+}
+
+
+/* =========================================
+   SMALL TABLETS
+========================================= */
+
+@media (max-width: 768px) {
+
+  .rb-portfolio-hero {
+    gap: 25px;
+  }
+
+  .rb-portfolio-hero h1 {
+    font-size: 49px;
+  }
+
+  .rb-portfolio-hero-image {
+    height: 350px;
+  }
+
+  .rb-portfolio-intro-content {
+    gap: 30px;
+  }
+
+  .rb-portfolio-gallery-heading h2 {
+    font-size: 55px;
+  }
+
+  .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(3n) .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(4n) .rb-portfolio-card-image {
+    height: 350px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE PHONES
+========================================= */
+
+@media (max-width: 600px) {
+
+  /* GENERAL */
+
+  .rb-portfolio-page {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  /* HERO */
+
+  .rb-portfolio-hero {
+    min-height: auto;
+    padding: 120px 7% 80px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+  }
+
+  .rb-portfolio-hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .rb-portfolio-eyebrow {
+    font-size: 8px;
+    letter-spacing: 2px;
+    gap: 9px;
+    margin-bottom: 22px;
+  }
+
+  .rb-portfolio-eyebrow::before {
+    width: 22px;
+    flex-shrink: 0;
+  }
+
+  .rb-portfolio-hero h1 {
+    font-size: clamp(48px, 12vw, 68px);
+    line-height: 1.05;
+    letter-spacing: -2.5px;
+  }
+
+  .rb-portfolio-hero-description {
+    max-width: 420px;
+    margin-top: 22px;
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .rb-portfolio-hero-image {
+    width: 100%;
+    height: 420px;
+    padding: 7px;
+  }
+
+  .rb-portfolio-hero-image img {
+    object-position: center 30%;
+  }
+
+  .rb-portfolio-hero-bottom {
+    position: static;
+    margin-top: 5px;
+    gap: 15px;
+    font-size: 7px;
+    letter-spacing: 1.5px;
+  }
+
+  /* INTRODUCTION */
+
+  .rb-portfolio-intro {
+    padding: 85px 7%;
+  }
+
+  .rb-portfolio-intro-top {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .rb-portfolio-intro-top span {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .rb-portfolio-intro-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .rb-portfolio-intro h2 {
+    font-size: clamp(42px, 10vw, 55px);
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+  }
+
+  .rb-portfolio-intro p {
+    max-width: 100%;
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  /* GALLERY */
+
+  .rb-portfolio-gallery {
+    padding: 85px 7% 100px;
+  }
+
+  .rb-portfolio-gallery-heading {
+    display: block;
+    margin-bottom: 40px;
+  }
+
+  .rb-portfolio-gallery-heading h2 {
+    font-size: clamp(42px, 10vw, 55px);
+    line-height: 1.1;
+  }
+
+  .rb-portfolio-gallery-heading p {
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
+  .rb-portfolio-gallery-count {
+    display: inline-block;
+    margin-top: 15px;
+  }
+
+  /* FILTERS */
+
+  .rb-portfolio-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 38px;
+  }
+
+  .rb-portfolio-filters button {
+    padding: 11px 13px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  /* GALLERY GRID */
+
+  .rb-portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 14px;
+  }
+
+  .rb-portfolio-card {
+    min-width: 0;
+  }
+
+  .rb-portfolio-card:nth-child(even) {
+    margin-top: 45px;
+  }
+
+  .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(3n) .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(4n) .rb-portfolio-card-image {
+    height: 280px;
+  }
+
+  .rb-portfolio-card-overlay {
+    opacity: 1;
+    padding: 12px;
+    background: linear-gradient(
+      to top,
+      rgba(16, 16, 15, 0.35),
+      transparent 45%
+    );
+  }
+
+  .rb-portfolio-card-overlay svg {
+    width: 36px;
+    height: 36px;
+    padding: 10px;
+  }
+
+  .rb-portfolio-card-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 15px 0;
+  }
+
+  .rb-portfolio-card-details h3 {
+    font-size: 19px;
+  }
+
+  .rb-portfolio-card-details span {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+  }
+
+  .rb-portfolio-card-number {
+    top: 12px;
+    left: 12px;
+    font-size: 8px;
+  }
+
+  /* CTA */
+
+  .rb-portfolio-cta {
+    padding: 90px 7%;
+  }
+
+  .rb-portfolio-cta > span {
+    font-size: 8px;
+    letter-spacing: 2.5px;
+  }
+
+  .rb-portfolio-cta h2 {
+    font-size: clamp(42px, 10vw, 55px);
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+  }
+
+  .rb-portfolio-cta > p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .rb-portfolio-cta-button {
+    gap: 17px;
+    padding: 16px 23px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 480px) {
+
+  .rb-portfolio-hero {
+    padding-top: 110px;
+    gap: 35px;
+  }
+
+  .rb-portfolio-hero h1 {
+    font-size: clamp(45px, 11.5vw, 56px);
+  }
+
+  .rb-portfolio-hero-image {
+    height: 370px;
+  }
+
+  .rb-portfolio-hero-bottom {
+    font-size: 6px;
+    letter-spacing: 1px;
+  }
+
+  .rb-portfolio-intro {
+    padding: 75px 7%;
+  }
+
+  .rb-portfolio-intro h2 {
+    font-size: 42px;
+  }
+
+  .rb-portfolio-gallery {
+    padding: 75px 6% 90px;
+  }
+
+  .rb-portfolio-gallery-heading h2 {
+    font-size: 43px;
+  }
+
+  .rb-portfolio-grid {
+    gap: 35px 12px;
+  }
+
+  .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(3n) .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(4n) .rb-portfolio-card-image {
+    height: 250px;
+  }
+
+  .rb-portfolio-card:nth-child(even) {
+    margin-top: 35px;
+  }
+
+  .rb-portfolio-card-details h3 {
+    font-size: 17px;
+  }
+
+  .rb-portfolio-cta {
+    padding: 80px 7%;
+  }
+
+  .rb-portfolio-cta h2 {
+    font-size: 43px;
+  }
+
+}
+
+
+/* =========================================
+   VERY SMALL PHONES
+========================================= */
+
+@media (max-width: 380px) {
+
+  .rb-portfolio-hero {
+    padding: 105px 6% 70px;
+    gap: 30px;
+  }
+
+  .rb-portfolio-hero h1 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+
+  .rb-portfolio-hero-description {
+    font-size: 12px;
+  }
+
+  .rb-portfolio-hero-image {
+    height: 320px;
+  }
+
+  .rb-portfolio-intro {
+    padding: 70px 6%;
+  }
+
+  .rb-portfolio-intro h2 {
+    font-size: 38px;
+  }
+
+  .rb-portfolio-intro p {
+    font-size: 12px;
+  }
+
+  .rb-portfolio-gallery {
+    padding: 70px 6% 80px;
+  }
+
+  .rb-portfolio-gallery-heading h2 {
+    font-size: 39px;
+  }
+
+  .rb-portfolio-filters {
+    gap: 7px;
+  }
+
+  .rb-portfolio-filters button {
+    padding: 9px 10px;
+    font-size: 7px;
+  }
+
+  .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(3n) .rb-portfolio-card-image,
+  .rb-portfolio-card:nth-child(4n) .rb-portfolio-card-image {
+    height: 220px;
+  }
+
+  .rb-portfolio-card-details h3 {
+    font-size: 15px;
+  }
+
+  .rb-portfolio-card-details span {
+    font-size: 6px;
+  }
+
+  .rb-portfolio-cta {
+    padding: 75px 6%;
+  }
+
+  .rb-portfolio-cta h2 {
+    font-size: 38px;
+  }
+
+  .rb-portfolio-cta-button {
+    padding: 15px 17px;
+    font-size: 9px;
+  }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY — REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .rb-portfolio-page *,
+  .rb-portfolio-page *::before,
+  .rb-portfolio-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}

@@ -1,0 +1,1019 @@
+/* =========================================
+   RAY BEAUTY — SERVICES PAGE
+   DARK EDITORIAL / ARTISTIC LUXURY
+========================================= */
+
+.rb-services-page {
+  width: 100%;
+  background: #10100f;
+  color: #f3eee5;
+  overflow: hidden;
+}
+
+/* =========================================
+   SHARED
+========================================= */
+
+.rb-services-section-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #b99a63;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.rb-services-section-label::before {
+  content: "";
+  width: 35px;
+  height: 1px;
+  background: #b99a63;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.rb-services-hero {
+  min-height: 680px;
+  padding: 100px 9%;
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 70px;
+  position: relative;
+
+  background:
+    radial-gradient(
+      circle at 10% 80%,
+      rgba(150, 116, 61, 0.12),
+      transparent 35%
+    ),
+    #10100f;
+}
+
+.rb-services-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.rb-services-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #b99a63;
+  font-size: 10px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 35px;
+}
+
+.rb-services-eyebrow::before {
+  content: "";
+  width: 35px;
+  height: 1px;
+  background: #b99a63;
+}
+
+.rb-services-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(58px, 7vw, 105px);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -4px;
+  margin: 0;
+}
+
+.rb-services-hero h1 em {
+  color: #b99a63;
+  font-weight: 400;
+}
+
+.rb-services-hero-content > p {
+  max-width: 390px;
+  color: #a49d91;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 30px;
+}
+
+.rb-services-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 30px;
+  padding: 17px 0;
+  border-bottom: 1px solid #b99a63;
+  color: #b99a63;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.rb-services-scroll:hover {
+  gap: 35px;
+}
+
+/* HERO IMAGE — NO GOLD FRAME */
+
+.rb-services-hero-image {
+  height: 510px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border: none;
+  padding: 0;
+}
+
+.rb-services-hero-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: saturate(0.85);
+}
+
+.rb-services-hero-bottom {
+  position: absolute;
+  bottom: 35px;
+  left: 9%;
+  right: 9%;
+  display: flex;
+  justify-content: space-between;
+  color: #817b70;
+  font-size: 9px;
+  letter-spacing: 3px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 18px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.rb-services-intro {
+  padding: 110px 9%;
+  background: #E8DDC5;
+  color: #171613;
+}
+
+.rb-services-intro-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 65px;
+}
+
+.rb-services-intro-top span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #8d7751;
+}
+
+.rb-services-intro-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: end;
+}
+
+.rb-services-intro h2 {
+  max-width: 700px;
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 5vw, 72px);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.rb-services-intro h2 em {
+  color: #96743d;
+}
+
+.rb-services-intro p {
+  max-width: 440px;
+  color: #686054;
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* =========================================
+   SERVICES HEADING
+========================================= */
+
+.rb-services-list {
+  padding: 110px 9% 140px;
+  background: #10100f;
+}
+
+.rb-services-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 65px;
+}
+
+.rb-services-list-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 5vw, 75px);
+  font-weight: 400;
+  margin: 15px 0 0;
+}
+
+.rb-services-list-heading h2 em {
+  color: #b99a63;
+}
+
+.rb-services-list-heading > p {
+  color: #8d877d;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   INDIVIDUAL SERVICES
+========================================= */
+
+.rb-services-items {
+  display: flex;
+  flex-direction: column;
+  gap: 130px;
+}
+
+.rb-services-item {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 100px;
+}
+
+.rb-services-item:nth-child(even) {
+  grid-template-columns: 0.85fr 1fr;
+}
+
+.rb-services-item:nth-child(even)
+.rb-services-item-image {
+  order: 2;
+}
+
+.rb-services-item-image {
+  height: 540px;
+  overflow: hidden;
+  background: #1c1b18;
+}
+
+.rb-services-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.85);
+  transition: transform 0.8s ease;
+}
+
+.rb-services-item:hover .rb-services-item-image img {
+  transform: scale(1.045);
+}
+
+.rb-services-item-content {
+  position: relative;
+  padding: 20px 0;
+}
+
+.rb-services-item-number {
+  display: block;
+  margin-bottom: 45px;
+  color: #b99a63;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+}
+
+.rb-services-item-subtitle {
+  color: #b99a63;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.rb-services-item-content h3 {
+  margin: 25px 0 30px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(45px, 5vw, 75px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.rb-services-item-content p {
+  max-width: 440px;
+  margin-bottom: 20px;
+  color: #a49d91;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* SERVICE LINK */
+
+.rb-services-book-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 25px;
+  padding: 17px 0;
+  border-bottom: 1px solid #b99a63;
+  color: #b99a63;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: gap 0.3s ease;
+}
+
+.rb-services-book-link:hover {
+  gap: 35px;
+}
+
+/* =========================================
+   CUSTOM LOOK CTA
+========================================= */
+
+.rb-services-custom {
+  padding: 130px 9%;
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(150, 116, 61, 0.14),
+      transparent 55%
+    ),
+    #171613;
+}
+
+.rb-services-custom-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.rb-services-custom .rb-services-section-label {
+  justify-content: center;
+}
+
+.rb-services-custom h2 {
+  margin: 25px auto 35px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(45px, 6vw, 82px);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.rb-services-custom h2 em {
+  color: #b99a63;
+}
+
+.rb-services-custom p {
+  max-width: 470px;
+  margin: 0 auto 35px;
+  color: #a49d91;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.rb-services-custom-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 17px 30px;
+  border: 1px solid #b99a63;
+  color: #b99a63;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+.rb-services-custom-button:hover {
+  background: #b99a63;
+  color: #10100f;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .rb-services-hero {
+    padding-inline: 6%;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 30px;
+  }
+
+  .rb-services-hero h1 {
+    font-size: 65px;
+  }
+
+  .rb-services-hero-image {
+    height: 420px;
+  }
+
+  .rb-services-intro-content {
+    gap: 45px;
+  }
+
+  .rb-services-list {
+    padding-inline: 6%;
+  }
+
+  .rb-services-item {
+    gap: 50px;
+  }
+
+  .rb-services-item-image {
+    height: 460px;
+  }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .rb-services-hero {
+    min-height: 600px;
+    padding: 125px 5% 75px;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 14px;
+  }
+
+  .rb-services-hero h1 {
+    font-size: clamp(27px, 7vw, 39px);
+    letter-spacing: -1.5px;
+  }
+
+  .rb-services-eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+    gap: 7px;
+    margin-bottom: 20px;
+  }
+
+  .rb-services-eyebrow::before {
+    width: 15px;
+  }
+
+  .rb-services-hero-content > p {
+    font-size: 10px;
+    line-height: 1.7;
+    margin-top: 18px;
+  }
+
+  .rb-services-hero-image {
+    height: 320px;
+  }
+
+  .rb-services-hero-bottom {
+    left: 5%;
+    right: 5%;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .rb-services-intro {
+    padding: 75px 7%;
+  }
+
+  .rb-services-intro-top {
+    margin-bottom: 40px;
+  }
+
+  .rb-services-intro-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .rb-services-intro h2 {
+    font-size: 46px;
+  }
+
+  .rb-services-list {
+    padding: 80px 5% 100px;
+  }
+
+  .rb-services-list-heading {
+    display: block;
+    margin-bottom: 40px;
+  }
+
+  .rb-services-list-heading h2 {
+    font-size: 48px;
+  }
+
+  .rb-services-list-heading > p {
+    margin-top: 15px;
+  }
+
+  .rb-services-items {
+    gap: 85px;
+  }
+
+  .rb-services-item,
+  .rb-services-item:nth-child(even) {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .rb-services-item:nth-child(even) .rb-services-item-image {
+    order: 2;
+  }
+
+  .rb-services-item-image {
+    height: 260px;
+  }
+
+  .rb-services-item-number {
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+
+  .rb-services-item-subtitle {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .rb-services-item-content h3 {
+    font-size: clamp(22px, 5vw, 32px);
+    margin: 15px 0;
+  }
+
+  .rb-services-item-content p {
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .rb-services-book-link {
+    gap: 10px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .rb-services-custom {
+    padding: 95px 7%;
+  }
+
+  .rb-services-custom h2 {
+    font-size: 48px;
+  }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .rb-services-hero-image {
+    height: 280px;
+  }
+
+  .rb-services-item-image {
+    height: 230px;
+  }
+
+  .rb-services-item-content h3 {
+    font-size: 23px;
+  }
+
+  .rb-services-intro h2,
+  .rb-services-custom h2 {
+    font-size: 40px;
+  }
+
+}
+
+/* =========================================
+   RAY BEAUTY — SERVICES RESPONSIVE REFINEMENT
+========================================= */
+
+/* LARGE TABLETS / SMALL LAPTOPS */
+@media (max-width: 1100px) {
+
+  .rb-services-hero {
+    padding-inline: 7%;
+    gap: 40px;
+  }
+
+  .rb-services-hero h1 {
+    font-size: clamp(58px, 6.5vw, 78px);
+  }
+
+  .rb-services-hero-image {
+    height: 450px;
+  }
+
+  .rb-services-intro-content {
+    gap: 60px;
+  }
+
+  .rb-services-item {
+    gap: 65px;
+  }
+
+  .rb-services-item-image {
+    height: 480px;
+  }
+
+  .rb-services-item-content h3 {
+    font-size: clamp(42px, 5vw, 65px);
+  }
+
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+  .rb-services-hero {
+    min-height: auto;
+    padding: 130px 6% 100px;
+    gap: 35px;
+  }
+
+  .rb-services-hero h1 {
+    font-size: clamp(48px, 6vw, 65px);
+    letter-spacing: -2px;
+  }
+
+  .rb-services-hero-image {
+    height: 390px;
+  }
+
+  .rb-services-intro {
+    padding: 90px 7%;
+  }
+
+  .rb-services-intro-content {
+    gap: 40px;
+  }
+
+  .rb-services-intro h2 {
+    font-size: 55px;
+  }
+
+  .rb-services-list {
+    padding: 95px 7% 110px;
+  }
+
+  .rb-services-item {
+    gap: 40px;
+  }
+
+  .rb-services-item-image {
+    height: 400px;
+  }
+
+  .rb-services-item-content h3 {
+    font-size: 48px;
+  }
+
+  .rb-services-item-number {
+    margin-bottom: 30px;
+  }
+
+}
+
+/* SMALL TABLETS */
+@media (max-width: 768px) {
+
+  .rb-services-hero {
+    gap: 25px;
+  }
+
+  .rb-services-hero h1 {
+    font-size: 48px;
+  }
+
+  .rb-services-hero-content > p {
+    font-size: 13px;
+  }
+
+  .rb-services-hero-image {
+    height: 340px;
+  }
+
+  .rb-services-intro-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .rb-services-intro h2 {
+    max-width: 600px;
+  }
+
+  .rb-services-list-heading h2 {
+    font-size: 58px;
+  }
+
+  .rb-services-item,
+  .rb-services-item:nth-child(even) {
+    gap: 30px;
+  }
+
+  .rb-services-item-image {
+    height: 350px;
+  }
+
+  .rb-services-item-content h3 {
+    font-size: 42px;
+  }
+
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+  .rb-services-hero {
+    min-height: auto;
+    padding: 125px 6% 95px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 40px;
+  }
+
+  .rb-services-hero-content {
+    width: 100%;
+  }
+
+  .rb-services-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+  }
+
+  .rb-services-eyebrow::before {
+    width: 25px;
+  }
+
+  .rb-services-hero h1 {
+    font-size: clamp(52px, 12vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+  }
+
+  .rb-services-hero-content > p {
+    max-width: 360px;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 22px;
+  }
+
+  .rb-services-scroll {
+    margin-top: 20px;
+    font-size: 9px;
+  }
+
+  .rb-services-hero-image {
+    width: 100%;
+    height: 420px;
+  }
+
+  .rb-services-hero-bottom {
+    position: static;
+    margin-top: 5px;
+    padding-top: 16px;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  /* INTRO */
+
+  .rb-services-intro {
+    padding: 75px 7%;
+  }
+
+  .rb-services-intro-top {
+    margin-bottom: 40px;
+    gap: 15px;
+  }
+
+  .rb-services-intro-top span {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .rb-services-intro-content {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .rb-services-intro h2 {
+    font-size: clamp(42px, 10vw, 55px);
+    line-height: 1.12;
+  }
+
+  .rb-services-intro p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  /* SERVICES LIST */
+
+  .rb-services-list {
+    padding: 80px 6% 95px;
+  }
+
+  .rb-services-list-heading {
+    display: block;
+    margin-bottom: 45px;
+  }
+
+  .rb-services-list-heading h2 {
+    font-size: clamp(43px, 10vw, 58px);
+    line-height: 1.1;
+  }
+
+  .rb-services-list-heading > p {
+    font-size: 10px;
+    line-height: 1.7;
+    margin-top: 15px;
+  }
+
+  .rb-services-items {
+    gap: 75px;
+  }
+
+  .rb-services-item,
+  .rb-services-item:nth-child(even) {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 25px;
+  }
+
+  .rb-services-item:nth-child(even) .rb-services-item-image {
+    order: 0;
+  }
+
+  .rb-services-item-image {
+    width: 100%;
+    height: 390px;
+  }
+
+  .rb-services-item-content {
+    padding: 0;
+  }
+
+  .rb-services-item-number {
+    font-size: 23px;
+    margin-bottom: 18px;
+  }
+
+  .rb-services-item-subtitle {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .rb-services-item-content h3 {
+    font-size: clamp(40px, 10vw, 55px);
+    margin: 15px 0 18px;
+  }
+
+  .rb-services-item-content p {
+    max-width: 480px;
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .rb-services-book-link {
+    margin-top: 12px;
+    gap: 18px;
+    font-size: 9px;
+  }
+
+  /* CUSTOM LOOK CTA */
+
+  .rb-services-custom {
+    padding: 90px 7%;
+  }
+
+  .rb-services-custom h2 {
+    font-size: clamp(43px, 10vw, 58px);
+    line-height: 1.12;
+  }
+
+  .rb-services-custom p {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+}
+
+/* SMALL PHONES */
+@media (max-width: 480px) {
+
+  .rb-services-hero {
+    padding-top: 115px;
+    gap: 32px;
+  }
+
+  .rb-services-hero h1 {
+    font-size: clamp(47px, 11.5vw, 58px);
+  }
+
+  .rb-services-hero-image {
+    height: 350px;
+  }
+
+  .rb-services-hero-bottom {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .rb-services-intro {
+    padding: 65px 7%;
+  }
+
+  .rb-services-intro h2 {
+    font-size: 43px;
+  }
+
+  .rb-services-list {
+    padding: 70px 6% 85px;
+  }
+
+  .rb-services-item-image {
+    height: 340px;
+  }
+
+  .rb-services-item-content h3 {
+    font-size: 43px;
+  }
+
+  .rb-services-custom {
+    padding: 80px 7%;
+  }
+
+  .rb-services-custom h2 {
+    font-size: 44px;
+  }
+
+  .rb-services-custom-button {
+    padding: 15px 22px;
+    font-size: 9px;
+  }
+
+}
+
+/* VERY SMALL PHONES */
+@media (max-width: 380px) {
+
+  .rb-services-hero h1 {
+    font-size: 44px;
+  }
+
+  .rb-services-hero-image {
+    height: 310px;
+  }
+
+  .rb-services-intro h2 {
+    font-size: 38px;
+  }
+
+  .rb-services-list-heading h2 {
+    font-size: 42px;
+  }
+
+  .rb-services-item-image {
+    height: 290px;
+  }
+
+  .rb-services-item-content h3 {
+    font-size: 38px;
+  }
+
+  .rb-services-item-content p {
+    font-size: 12px;
+  }
+
+  .rb-services-custom h2 {
+    font-size: 39px;
+  }
+
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+
+  .rb-services-page *,
+  .rb-services-page *::before,
+  .rb-services-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}

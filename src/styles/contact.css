@@ -1,0 +1,376 @@
+/* =========================================
+   RAY BEAUTY — CONTACT PAGE
+   LUXURY EDITORIAL DESIGN
+   BLACK • GOLD • CREAM
+========================================= */
+
+.rb-contact-page {
+  width: 100%;
+  overflow: hidden;
+  background: #10100f;
+  color: #f3eee5;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.rb-contact-hero {
+  position: relative;
+  min-height: 720px;
+  padding: 160px 7% 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(185, 154, 99, 0.12),
+      transparent 55%
+    ),
+    #10100f;
+}
+
+.rb-contact-hero-content {
+  max-width: 850px;
+  position: relative;
+  z-index: 2;
+}
+
+.rb-contact-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  color: #b99a63;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 35px;
+}
+
+.rb-contact-eyebrow::before {
+  content: "";
+  width: 35px;
+  height: 1px;
+  background: #b99a63;
+}
+
+.rb-contact-hero-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(75px, 10vw, 135px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -5px;
+  margin: 0 0 30px;
+}
+
+.rb-contact-hero-content h1 em {
+  color: #b99a63;
+  font-weight: 400;
+}
+
+.rb-contact-hero-content > p {
+  max-width: 470px;
+  margin: 0 auto 40px;
+  color: rgba(243, 238, 229, 0.65);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.rb-contact-scroll {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  color: #f3eee5;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: color 0.3s ease;
+}
+
+.rb-contact-scroll span {
+  color: #b99a63;
+  font-size: 20px;
+}
+
+.rb-contact-scroll:hover {
+  color: #b99a63;
+}
+
+/* HERO BOTTOM */
+
+.rb-contact-hero-bottom {
+  position: absolute;
+  bottom: 35px;
+  left: 7%;
+  right: 7%;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(243, 238, 229, 0.45);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   CONTACT DETAILS
+========================================= */
+
+.rb-contact-details {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 100px;
+  padding: 140px 10%;
+  background: #e8ddc5;
+  color: #171613;
+}
+
+.rb-contact-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #927344;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.rb-contact-section-label::before {
+  content: "";
+  width: 30px;
+  height: 1px;
+  background: #927344;
+}
+
+.rb-contact-details-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(55px, 6vw, 80px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -2px;
+  margin: 35px 0 25px;
+}
+
+.rb-contact-details-heading h2 em {
+  color: #927344;
+  font-weight: 400;
+}
+
+.rb-contact-details-heading > p {
+  max-width: 370px;
+  color: rgba(23, 22, 19, 0.65);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   CONTACT METHODS
+========================================= */
+
+.rb-contact-methods {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rb-contact-method {
+  display: grid;
+  grid-template-columns: 48px 1fr 25px;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(23, 22, 19, 0.2);
+  color: #171613;
+  text-decoration: none;
+  transition: padding 0.3s ease;
+}
+
+.rb-contact-method:first-child {
+  border-top: 1px solid rgba(23, 22, 19, 0.2);
+}
+
+.rb-contact-method:hover {
+  padding-left: 10px;
+}
+
+.rb-contact-method-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(146, 115, 68, 0.5);
+  color: #927344;
+}
+
+.rb-contact-method-label {
+  display: block;
+  color: #927344;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.rb-contact-method h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.rb-contact-method > svg {
+  color: #927344;
+  transition: transform 0.3s ease;
+}
+
+.rb-contact-method:hover > svg {
+  transform: translate(4px, -4px);
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+
+.rb-contact-cta {
+  min-height: 480px;
+  padding: 120px 7%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(185, 154, 99, 0.13),
+      transparent 55%
+    ),
+    #10100f;
+}
+
+.rb-contact-cta h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(55px, 7vw, 90px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -3px;
+  margin: 30px 0 20px;
+}
+
+.rb-contact-cta h2 em {
+  color: #b99a63;
+  font-weight: 400;
+}
+
+.rb-contact-cta > p {
+  color: rgba(243, 238, 229, 0.6);
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.rb-contact-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 17px 27px;
+  border: 1px solid #b99a63;
+  color: #f3eee5;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.rb-contact-cta-button:hover {
+  background: #b99a63;
+  color: #10100f;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+  .rb-contact-details {
+    gap: 55px;
+    padding-inline: 7%;
+  }
+}
+
+@media (max-width: 700px) {
+  .rb-contact-hero {
+    min-height: 650px;
+    padding: 140px 6% 100px;
+  }
+
+  .rb-contact-hero-content h1 {
+    font-size: clamp(65px, 13vw, 90px);
+    letter-spacing: -3px;
+  }
+
+  .rb-contact-hero-bottom {
+    bottom: 25px;
+  }
+
+  .rb-contact-details {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding: 100px 7%;
+  }
+
+  .rb-contact-details-heading h2 {
+    font-size: 65px;
+  }
+
+  .rb-contact-cta {
+    min-height: 420px;
+    padding: 100px 7%;
+  }
+}
+
+@media (max-width: 480px) {
+  .rb-contact-hero {
+    min-height: 600px;
+    padding-top: 120px;
+  }
+
+  .rb-contact-hero-content h1 {
+    font-size: 60px;
+  }
+
+  .rb-contact-eyebrow {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .rb-contact-method {
+    grid-template-columns: 40px 1fr 20px;
+    gap: 13px;
+    padding: 23px 0;
+  }
+
+  .rb-contact-method-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .rb-contact-method h3 {
+    font-size: 18px;
+  }
+
+  .rb-contact-cta h2 {
+    font-size: 55px;
+  }
+
+  .rb-contact-cta > p {
+    max-width: 300px;
+  }
+}

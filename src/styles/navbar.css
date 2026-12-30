@@ -1,0 +1,270 @@
+/* =========================================
+   RAY BEAUTY — BLACK & GOLD NAVIGATION
+========================================= */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #111111;
+  border-bottom: 1px solid rgba(198, 161, 91, 0.25);
+  transition: background 0.3s ease;
+}
+
+.navbar-container {
+  width: 90%;
+  max-width: 1600px;
+  min-height: 88px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+}
+
+/* BRAND */
+
+.navbar-brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: fit-content;
+  text-decoration: none;
+}
+
+.brand-name {
+  color: #c6a15b;
+  font-family: var(--font-heading);
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.brand-subtitle {
+  margin-top: 5px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 3vw, 45px);
+}
+
+.nav-links > a:not(.mobile-booking) {
+  position: relative;
+  padding: 8px 0;
+
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+/* GOLD UNDERLINE */
+
+.nav-links > a:not(.mobile-booking)::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+  width: 0;
+  height: 1px;
+
+  background: #c6a15b;
+  transition: width 0.3s ease;
+}
+
+/* HOVER AND ACTIVE STATE */
+
+.nav-links > a:not(.mobile-booking):hover,
+.nav-links > a.active {
+  color: #c6a15b;
+}
+
+.nav-links > a:not(.mobile-booking):hover::after,
+.nav-links > a.active::after {
+  width: 100%;
+}
+
+/* BOOKING BUTTON */
+
+.nav-booking {
+  justify-self: end;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  padding: 15px 20px;
+
+  background: #c6a15b;
+  color: #111111;
+  border: 1px solid #c6a15b;
+
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.nav-booking:hover {
+  background: transparent;
+  color: #c6a15b;
+  transform: translateY(-2px);
+}
+
+.nav-booking svg {
+  transition: transform 0.3s ease;
+}
+
+.nav-booking:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* MOBILE ELEMENTS */
+
+.mobile-menu-toggle,
+.mobile-booking {
+  display: none;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+  .navbar-container {
+    width: 92%;
+    grid-template-columns: 1fr 2fr 1fr;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links > a:not(.mobile-booking) {
+    font-size: 10px;
+  }
+
+  .nav-booking {
+    padding: 13px 12px;
+    font-size: 8px;
+    gap: 8px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .navbar-container {
+    width: 88%;
+    min-height: 76px;
+
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .brand-name {
+    font-size: 27px;
+  }
+
+  .nav-booking {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px;
+
+    background: transparent;
+    border: none;
+    color: #c6a15b;
+
+    cursor: pointer;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 76px;
+    left: 0;
+
+    width: 100%;
+    padding: 35px 7% 40px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+
+    background: #111111;
+    border-top: 1px solid rgba(198, 161, 91, 0.2);
+    border-bottom: 1px solid rgba(198, 161, 91, 0.25);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-12px);
+
+    transition: all 0.3s ease;
+  }
+
+  .nav-links.nav-active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .nav-links > a:not(.mobile-booking) {
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 13px;
+  }
+
+  .nav-links > a:not(.mobile-booking):hover,
+  .nav-links > a.active {
+    color: #c6a15b;
+  }
+
+  .mobile-booking {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    padding: 16px 20px;
+
+    background: #c6a15b;
+    color: #111111 !important;
+    border: 1px solid #c6a15b;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+
+  .mobile-booking:hover {
+    background: transparent;
+    color: #c6a15b !important;
+  }
+}
